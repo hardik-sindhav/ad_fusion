@@ -1,0 +1,36 @@
+name: ad_fusion
+description: >-
+  AdMob, Meta Audience Network, Unity Ads and Liftoff (Vungle) in one Android
+  plugin. Banner, interstitial and rewarded ads with an automatic fallback
+  waterfall, so a failed network never leaves an empty ad slot.
+version: 1.0.0
+homepage: https://procutout.com
+# repository: https://github.com/<you>/ad_fusion
+# issue_tracker: https://github.com/<you>/ad_fusion/issues
+
+topics:
+  - ads
+  - admob
+  - monetization
+  - mediation
+  - unity-ads
+
+environment:
+  sdk: ^3.13.0
+  flutter: '>=3.47.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.adfusion.ad_fusion
+        pluginClass: AdFusionPlugin
